@@ -20,6 +20,7 @@ Als letzter Arbeitsschritt des Tages wurde gemeinsam im Team eine Customer-Journ
 
 ![map](https://user-images.githubusercontent.com/63352229/195094215-14e80652-7124-4f49-bff5-4204856881a4.jpg)
 
+Retrospektiv kann der erste Design-Sprint-Tag als Erfolg gewertet werden. Alle Arbeitsschritte wurden erfolgreich und innerhalb des vorgegebenen Zeitrahmens erledigt und anschließend dokumentiert. Es konnte spezifiziert werden, welche Probleme in dem Projektkontext existieren, und welche Hürden bei der Lösung dieser entstehen könnten. Auf den Ergebnissen dieses ersten Arbeitstages können anschließend die weiteren Arbeitsschritte aufbauen.
 
 # Tag 2: 11.10.2022
 
