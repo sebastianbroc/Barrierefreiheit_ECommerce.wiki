@@ -24,4 +24,6 @@ Retrospektiv kann der erste Design-Sprint-Tag als Erfolg gewertet werden. Alle A
 
 # Tag 2: 11.10.2022
 
-lalala
+Zunächst wurde recherchiert, welche Lösungen und Produkte bereits für den gegebenen Problemkontext der Barrierefreiheit im Web existieren.  Anhand der Lightning Demo wurden diese anschließend zusammengetragen und gruppiert bzw. strukturiert. Der "Sweet-Spot", an welchem das Projekt anknüpfen soll, wurde an der Tafel anhand von orangenen Post-Its festgehalten.
+
+![lightning_demo](https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg)
