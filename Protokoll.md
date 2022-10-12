@@ -24,6 +24,8 @@ Retrospektiv kann der erste Design-Sprint-Tag als Erfolg gewertet werden. Alle A
 
 # Tag 2: 11.10.2022
 
-Zunächst wurde recherchiert, welche Lösungen und Produkte bereits für den gegebenen Problemkontext der Barrierefreiheit im Web existieren.  Anhand der Lightning Demo wurden diese anschließend zusammengetragen und gruppiert bzw. strukturiert. Der "Sweet-Spot", an welchem das Projekt anknüpfen soll, wurde an der Tafel anhand von orangenen Post-Its festgehalten.
+Zunächst wurde recherchiert, welche Lösungen und Produkte bereits für den gegebenen Problemkontext der Barrierefreiheit im Web existieren.  Anhand der Lightning Demo wurden diese anschließend zusammengetragen und gruppiert bzw. strukturiert. Der "Sweet-Spot", an welchem das Projekt anknüpfen soll, wurde an der Tafel anhand von orangenen Post-Its festgehalten. Die Lösungen, welche erdacht wurden, waren dabei drastisch unterschiedlicher Natur. So entstand die Idee eines "accessibility-Linters", welcher als Add-On für eine IDE wie VisualStudioCode umzusetzen wäre, und HTML-Inhalte bereits während der Entwicklung auf Barrierefreiheit prüft (auf dem Foto der Tafel oben rechts zu sehen). Der Entwickler würde dann gegebenenfalls direkt informiert, sollten Elemente beispielsweise ungünstig für die Nutzung mit Screenreadern implementiert sein.
+
+Da durch die Project Owner allerdings bereits vorgegeben wurde, dass das Konzept des Projekts eine "Offene Plattform für Implementierungsansätze" sein soll, wurde diese Idee im weiteren Verlauf des Design Sprints nicht weiter erforscht.
 
 ![lightning_demo](https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg)
