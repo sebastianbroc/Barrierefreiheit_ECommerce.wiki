@@ -7,24 +7,24 @@ Anhand eines Kickoff-Meetings wurden mit den Project-Ownern Christian Noss und N
 # Tag 1: 10.10.2022
 Zunächst wurden fiktive Experteninterviews zum Thema "Barrierefreiheit auf Webseiten" durchgeführt. Aus den Interviews entstanden neue Aspekte, welche "How might we..." Fragen aufwarfen. Ein wichtiger Aspekt war beispielsweise die Erkenntnis, dass es verschiedene Arten und Schweregrade von körperlichen Einschränkungen gibt, welche die Interaktion mit Webseiten erschweren. Probleme, welche identifiziert wurden und welche es zu beheben gilt, wurden zunächst auf Post-Its festgehalten und anschließend anhand eines Miro-Boards dokumentiert, und anschließend wurde anhand eines Dot-Votings abgestimmt, welche Probleme im Fokus stehen sollten.
 
-<img src="https://user-images.githubusercontent.com/63352229/195092262-6689f505-d2f9-4713-88e3-f08f7abab68a.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195092262-6689f505-d2f9-4713-88e3-f08f7abab68a.jpg" width="600" height="400" />
+<img src="https://user-images.githubusercontent.com/63352229/195092262-6689f505-d2f9-4713-88e3-f08f7abab68a.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195092262-6689f505-d2f9-4713-88e3-f08f7abab68a.jpg" width="400" height="400" />
 
 
 Aus diesen allgemeineren Hürden wurden langfristige Ziele erarbeitet, und erneut über dessen Relevanz abgestimmt. Hierbei wurde deutlich, dass alle Teammitglieder einstimmig das selbe Ziel als besonders Relevant ansehen.
 
 
-<img src="https://user-images.githubusercontent.com/63352229/195092870-3b9748b1-8c06-4615-a0fe-0385940924b0.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195092870-3b9748b1-8c06-4615-a0fe-0385940924b0.jpg" width="500" height="400" />
+<img src="https://user-images.githubusercontent.com/63352229/195092870-3b9748b1-8c06-4615-a0fe-0385940924b0.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195092870-3b9748b1-8c06-4615-a0fe-0385940924b0.jpg" width="400" height="400" />
 
 
 Basierend auf dem langfristigen Ziel wurden Hürden erdacht, welche wahrscheinlich dem Erreichen des Ziels im Weg stehen könnten. Auch über diese Ziele wurde anhand eines Dot-Votings in der Gruppe abgestimmt.
 
 
-<img src="https://user-images.githubusercontent.com/63352229/195093725-c26f2983-d6eb-44a3-a26f-b20d4683b887.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195093725-c26f2983-d6eb-44a3-a26f-b20d4683b887.jpg" width="600" height="400" align="right" />
+<img src="https://user-images.githubusercontent.com/63352229/195093725-c26f2983-d6eb-44a3-a26f-b20d4683b887.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195093725-c26f2983-d6eb-44a3-a26f-b20d4683b887.jpg" width="400" height="400" />
 
 Als letzter Arbeitsschritt des Tages wurde gemeinsam im Team eine Customer-Journey-Map erarbeitet.
 
 
-<img src="https://user-images.githubusercontent.com/63352229/195094215-14e80652-7124-4f49-bff5-4204856881a4.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195094215-14e80652-7124-4f49-bff5-4204856881a4.jpg" width="600" height="400" align="right" />
+<img src="https://user-images.githubusercontent.com/63352229/195094215-14e80652-7124-4f49-bff5-4204856881a4.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195094215-14e80652-7124-4f49-bff5-4204856881a4.jpg" width="600" height="400" />
 
 Retrospektiv kann der erste Design-Sprint-Tag als Erfolg gewertet werden. Alle Arbeitsschritte wurden erfolgreich und innerhalb des vorgegebenen Zeitrahmens erledigt und anschließend dokumentiert. Es konnte spezifiziert werden, welche Probleme in dem Projektkontext existieren, und welche Hürden bei der Lösung dieser entstehen könnten. Auf den Ergebnissen dieses ersten Arbeitstages können anschließend die weiteren Arbeitsschritte aufbauen.
 
