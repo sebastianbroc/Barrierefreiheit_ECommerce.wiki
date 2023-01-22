@@ -56,7 +56,15 @@ Dennoch können Nutzer Annotationen in Guidelines verfassen, welche anderen Nutz
 Der in Figma entwickelte Prototyp ([Link](https://www.figma.com/proto/H6dCswH7iSZ7NxNCQo0yCK/Prototype-Design-Sprint-P1?page-id=0%3A1&node-id=39%3A745&viewport=469%2C78%2C0.2&scaling=min-zoom&starting-point-node-id=39%3A745)) wurde stets weiterentwickelt. In ca. 2-3wöchigen Abständen wurden Meetings mit den Project Ownern abgehalten, um neue Ideen oder Erkenntnisse zu besprechen.
 
 ## Nutzerinterviews
-Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews nach dem "Think Aloud" Prinzip durchgeführt. Die Testnutzer sollten sich durch den Figma-Prototypen klicken und dabei sagen, was sie gut oder schlecht finden. Die Ergebnisse wurden stichpunktartig festgehalten. So konnten durch die Interviews Prinzipien wie die Annotationen oder der grundsätzliche Aufbau als sinnvoll bestätigt werden, doch es wurden andere Punkte deutlich, welche Verbesserungsdarf aufweisen oder Fragen aufwarfen, welche sich im bisherigen Prozess nicht stellten.
+Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews nach dem "Think Aloud" Prinzip durchgeführt. Die Testnutzer sollten sich durch den Figma-Prototypen klicken und dabei sagen, was sie gut oder schlecht finden. Zusätzlich wurden den Nutzern parallel die vorher erarbeiteten Sprintfragen gestellt, um Antworten spezifisch zu diesen Fragen erhalten zu können. Die Ergebnisse wurden stichpunktartig festgehalten. So konnten durch die Interviews Prinzipien wie die Annotationen oder der grundsätzliche Aufbau als sinnvoll bestätigt werden, doch es wurden andere Punkte deutlich, welche Verbesserungsdarf aufweisen oder Fragen aufwarfen, welche sich im bisherigen Prozess nicht stellten.
+
+### Interview-Fragen (Bezug zu Sprintfragen)
+* Kommst du mit der Bedienung des Systems gut zurecht?
+* Hast du den Eindruck, dass die Informationen sinnvoll sind und dass du etwas für deinen Alltag gelernt hast?
+* Hast du das Gefühl, die Informationen haben eine wissenschaftliche Grundlage und sind generell Vertrauenswürdig?
+* Hast du das Gefühl, Accessibility-Probleme werden aus verschiedenen Perspektiven betrachtet?
+* Findest du, es werden auch spezifische Problemfälle durch die Plattform abgedeckt?
+* Hast du den Eindruck, die Plattform ist kollaborativ?
 
 ### Positive Punkte
 * Die generelle Navigation und der Aufbau des Prinzips ist schlüssig
