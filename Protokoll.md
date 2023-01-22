@@ -51,8 +51,26 @@ Auf Basis der Storyboards konnte nun die Entwicklung des Prototypen anhand von F
 
 Dennoch können Nutzer Annotationen in Guidelines verfassen, welche anderen Nutzern angezeigt werden, damit der kollaborative Aspekt der Plattform sich nicht lediglich auf eine gewählte Handvoll an Personen beschränkt. Diese Annotationen werden allen Nutzern angezeigt und können positiv oder negativ bewertet werden. So erhalten Experten Feedback zu Inhalten, und Input von Nutzern, welche nicht für einen Expertenstatus qualifiziert sind, kann kontrolliert in die Plattform einfließen.
 
+# Nach dem Design Sprint
 
+Der in Figma entwickelte Prototyp ([Link](https://www.figma.com/proto/H6dCswH7iSZ7NxNCQo0yCK/Prototype-Design-Sprint-P1?page-id=0%3A1&node-id=39%3A745&viewport=469%2C78%2C0.2&scaling=min-zoom&starting-point-node-id=39%3A745)) wurde stets weiterentwickelt. In ca. 2-3wöchigen Abständen wurden Meetings mit den Project Ownern abgehalten, um neue Ideen oder Erkenntnisse zu besprechen.
 
+## Nutzerinterviews
+Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews nach dem "Think Aloud" Prinzip durchgeführt. Die Testnutzer sollten sich durch den Figma-Prototypen klicken und dabei sagen, was sie gut oder schlecht finden. Die Ergebnisse wurden stichpunktartig festgehalten. So konnten durch die Interviews Prinzipien wie die Annotationen oder der grundsätzliche Aufbau als sinnvoll bestätigt werden, doch es wurden andere Punkte deutlich, welche Verbesserungsdarf aufweisen oder Fragen aufwarfen, welche sich im bisherigen Prozess nicht stellten.
+
+### Positive Punkte
+* Die generelle Navigation und der Aufbau des Prinzips ist schlüssig
+* Der Eindruck über das System ist gut und professionell
+* Das Annotationsprinzip kam sehr gut an und funktioniert den Interviewpartnern nach besser als "herkömmliche" Kommentare
+* Es wurde universell bestätigt, dass das System das Potenzial besitzt, spezifische Fälle zum Thema Barrierefreiheit im Web abzudecken
+* Der kollaborative Charakter des Systems wurde deutlich, und Nutzer hatten den Eindruck, dass das Wissen einer Vielzahl von Personen beigetragen wurde
+
+### Negative Punkte
+* Visuelle/Gestalterische Elemente: Schrift der Guidelines zu klein, Blocksatz würde in Guidelines besser aussehen, die Bilder für die Kategorien auf der Übersichtsseite sind unpassend gewählt, der Button zum Vorlesen einer Guideline wäre als ein Ohr-Symbol verständlicher
+* Haben Guidelines ohne den Status "bestätigt" überhaupt eine Daseinsberechtigung im System gegenüber von Nicht-Experten-Nutzern? Die Informationen wirken so nicht seriös
+* Das Bestätigungsprinzip von Nutzern und Guidelines ist verständlich, aber es muss trotzdem garantiert werden, dass die Informationen einer Guideline vertrauenswürdig sind. (Selbst das Einreichen einer Bachelorarbeit muss eine Person nicht unbedingt zu einem Experten machen)
+* Eine eigene Sektion mit Quellen zu jeder Guideline könnte Vertrauen in die Informationen schaffen
+* Auch im Prototypen sollten korrekte Inhalte vorhanden sein (z.B. kein Lorem Ipsum), damit der Prototyp seriös wirkt und nah an der Realität getestet werden kann
 
 
 
