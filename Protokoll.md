@@ -1,7 +1,7 @@
 # Vor dem Design Sprint
 Anhand eines Kickoff-Meetings wurden mit den Project-Ownern Christian Noss und Nathalie Kuhn die Kernaspekte des Projekts besprochen. Erste Notizen mit Ideen, Ansätzen und Fragestellungen wurden aufgeschrieben.
 
-<img src="https://user-images.githubusercontent.com/63352229/195091340-cbb535f6-7f95-4437-9add-6740669e5b47.png" data-canonical-src="https://user-images.githubusercontent.com/63352229/195091340-cbb535f6-7f95-4437-9add-6740669e5b47.png" width="600" height="400" align="right" />
+<img src="https://user-images.githubusercontent.com/63352229/195091340-cbb535f6-7f95-4437-9add-6740669e5b47.png" data-canonical-src="https://user-images.githubusercontent.com/63352229/195091340-cbb535f6-7f95-4437-9add-6740669e5b47.png" width="600" height="400"/>
 
 
 # Tag 1: 10.10.2022
@@ -34,7 +34,7 @@ Zunächst wurde recherchiert, welche Lösungen und Produkte bereits für den geg
 
 Da durch die Project Owner allerdings bereits vorgegeben wurde, dass das Konzept des Projekts eine "Offene Plattform für Implementierungsansätze" sein soll, wurde diese Idee im weiteren Verlauf des Design Sprints nicht weiter erforscht.
 
-<img src="https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg" width="600" height="400" align="right" />
+<img src="https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg" data-canonical-src="https://user-images.githubusercontent.com/63352229/195103344-4d5a6a49-90f8-4608-95ec-6b20a3f91b37.jpg" width="600" height="400"/>
 
 # Tag 3: 12.10.2022
 
