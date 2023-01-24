@@ -80,6 +80,12 @@ Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews
 * Eine eigene Sektion mit Quellen zu jeder Guideline könnte Vertrauen in die Informationen schaffen
 * Auch im Prototypen sollten korrekte Inhalte vorhanden sein (z.B. kein Lorem Ipsum), damit der Prototyp seriös wirkt und nah an der Realität getestet werden kann
 
+## Backlog
+
+Im [Projekt-Board](https://github.com/users/sebastianbroc/projects/1/views/1) dieses Repositories wurde im Anschluss der Nutzerinterviews der Backlog angelegt. Dabei wurden für alle erforderlichen Funktionalitäten Issues als User-Storys nach dem Schema des [Behavior Driven Development](https://de.wikipedia.org/wiki/Behavior_Driven_Development) angelegt. 
+
+So erhalten Potenzielle Entwickler, welche das System umsetzen sollen, alles, was benötigt wird, um die Anforderungen umzusetzen. Zusätzlich sind Motivation, Zweck und Ziele der Funktionalitäten somit eindeutig dokumentiert.
+
 
 
 
