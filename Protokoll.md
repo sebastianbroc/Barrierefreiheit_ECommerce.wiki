@@ -82,7 +82,7 @@ Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews
 
 ## Möglicher Ansatz einer Implementation
 ### Backend
-<img width="1133" alt="Flowchart" src="https://user-images.githubusercontent.com/12944992/227259125-74d3dd46-5646-4d6d-aa45-cc2aeeb02b73.png">
+<img height="1000" alt="Flowchart" src="https://user-images.githubusercontent.com/12944992/227259125-74d3dd46-5646-4d6d-aa45-cc2aeeb02b73.png">
 
 ### Collaborative Editor (inkl. System)
 <img width="2986" alt="Frame 3" src="https://user-images.githubusercontent.com/12944992/227260337-499e9028-c4e5-4fb1-a838-8f82ac398d3d.png">
