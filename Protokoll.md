@@ -80,6 +80,14 @@ Parallel zur ständigen Weiterentwicklung des Prototypen wurden Nutzerinterviews
 * Eine eigene Sektion mit Quellen zu jeder Guideline könnte Vertrauen in die Informationen schaffen
 * Auch im Prototypen sollten korrekte Inhalte vorhanden sein (z.B. kein Lorem Ipsum), damit der Prototyp seriös wirkt und nah an der Realität getestet werden kann
 
+## Möglicher Ansatz einer Implementation
+### Backend
+<img width="1133" alt="Flowchart" src="https://user-images.githubusercontent.com/12944992/227259125-74d3dd46-5646-4d6d-aa45-cc2aeeb02b73.png">
+
+### Collaborative Editor (inkl. System)
+<img width="2986" alt="Frame 3" src="https://user-images.githubusercontent.com/12944992/227260337-499e9028-c4e5-4fb1-a838-8f82ac398d3d.png">
+
+
 ## Backlog
 
 Im [Projekt-Board](https://github.com/users/sebastianbroc/projects/1/views/1) dieses Repositories wurde im Anschluss der Nutzerinterviews der Backlog angelegt. Dabei wurden für alle erforderlichen Funktionalitäten Issues als User-Storys nach dem Schema des [Behavior Driven Development](https://de.wikipedia.org/wiki/Behavior_Driven_Development) angelegt. 
